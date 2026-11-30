@@ -1,6 +1,5 @@
-###
-# Reads from file, line by line
-#
+
 with open('countries.txt', 'r') as file:
+    contries = file.read()
     for line in file:
-        print(line, end="")
+        print(line,contries)
